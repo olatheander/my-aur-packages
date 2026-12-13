@@ -1,0 +1,17 @@
+# makepkg working directories
+src/
+pkg/
+
+# Built Arch packages and signatures
+*.pkg.tar*
+*.pkg.tar*.sig
+
+# Downloaded bare git repository for losslesscut
+/losslesscut/
+
+# Common downloaded source archives (if added later)
+*.tar.gz
+*.tar.xz
+*.tar.zst
+*.tar.bz2
+*.zip
